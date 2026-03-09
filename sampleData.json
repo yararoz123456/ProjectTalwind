@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "يعرب",
+    "email": "yarub@example.com",
+    "role": "admin",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Sara",
+    "email": "sara@example.com",
+    "role": "editor",
+    "active": false
+  },
+  {
+    "id": 3,
+    "name": "Omar",
+    "email": "omar@example.com",
+    "role": "viewer",
+    "active": true
+  },
+  {
+    "id": 101,
+    "title": "Laptop",
+    "price": 1200.50,
+    "currency": "USD",
+    "inStock": true
+  },
+  {
+    "id": 102,
+    "title": "Smartphone",
+    "price": 799.99,
+    "currency": "USD",
+    "inStock": false
+  },
+  {
+    "theme": "dark",
+    "language": "ar",
+    "notifications": true
+  }
+]
